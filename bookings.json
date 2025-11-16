@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Sarah Connor",
+    "email": "sarah.connor@example.com",
+    "checkIn": "2025-11-20T00:00:00.000Z",
+    "checkOut": "2025-11-25T00:00:00.000Z",
+    "guests": 2,
+    "roomType": "Luxury Cabin (2 Guests)",
+    "resort": "Whispering Pines Retreat",
+    "status": "Confirmed",
+    "bookedByUserId": "user_sc_4920"
+  },
+  {
+    "name": "John Doe",
+    "email": "john.doe@test.com",
+    "checkIn": "2025-12-15T00:00:00.000Z",
+    "checkOut": "2025-12-22T00:00:00.000Z",
+    "guests": 4,
+    "roomType": "Family Villa (6 Guests)",
+    "resort": "Whispering Pines Retreat",
+    "status": "Pending",
+    "bookedByUserId": "user_jd_1010"
+  },
+  {
+    "name": "Alex Mercer",
+    "email": "alex.mercer@corp.net",
+    "checkIn": "2026-01-05T00:00:00.000Z",
+    "checkOut": "2026-01-08T00:00:00.000Z",
+    "guests": 2,
+    "roomType": "Honeymoon Suite (2 Guests)",
+    "resort": "Whispering Pines Retreat",
+    "status": "Confirmed",
+    "bookedByUserId": "user_am_5555"
+  },
+  {
+    "name": "Jane Smith",
+    "email": "jane.smith@email.com",
+    "checkIn": "2025-10-01T00:00:00.000Z",
+    "checkOut": "2025-10-07T00:00:00.000Z",
+    "guests": 4,
+    "roomType": "Forest Tent (4 Guests)",
+    "resort": "Whispering Pines Retreat",
+    "status": "Cancelled",
+    "bookedByUserId": "user_js_7329"
+  },
+  {
+    "name": "Robert Oppenheimer",
+    "email": "robert@atom.com",
+    "checkIn": "2026-03-10T00:00:00.000Z",
+    "checkOut": "2026-03-14T00:00:00.000Z",
+    "guests": 2,
+    "roomType": "Premium Suite (4 Guests)",
+    "resort": "Whispering Pines Retreat",
+    "status": "Pending",
+    "bookedByUserId": "user_ro_9999"
+  }
+]
